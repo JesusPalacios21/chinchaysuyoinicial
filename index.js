@@ -76,11 +76,10 @@
   var MS = 5000,
     PH = [
       {
-        p: "img/grupal1.jpeg",
+        p: "img/grupalprincipal.jpg",
         t: "Nuestros pequeños graduados",
         d: "I.E. Chinchaysuyo · Cinco añitos “B”",
       },
-      { p: "img/grupal2.jpeg", t: "Promoción 2026", d: "Cinco añitos “B”" },
     ],
     gs = $("gstage"),
     th = $("thumbs"),
