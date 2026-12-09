@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Cinco Añitos “B” 2026 · Invitación</title>
+    <meta name="theme-color" content="#161c4a" />
+    <meta property="og:title" content="Cinco Añitos “B” 2026 · Invitación" />
+    <meta
+      property="og:description"
+      content="I.E. Chinchaysuyo · 18 de diciembre"
+    />
+    <meta
+      property="og:image"
+      content="https://TU-DOMINIO.vercel.app/img/head.jpg"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;0,600;0,700;1,400&family=Pinyon+Script&family=Jost:wght@300;400;500&family=Cinzel:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <canvas id="fx"></canvas>
+    <div id="gate">
+      <div class="cur cl"></div>
+      <div class="cur cr"></div>
+      <div class="gin">
+        <div class="lw">
+          <div class="sunr"></div>
+          <div class="logo">
+            <img
+              src="img/insigniaa.png"
+              alt="Insignia del colegio"
+              onerror="this.remove()"
+            />
+          </div>
+        </div>
+        <p class="cap">Estás invitado</p>
+        <p class="tw" id="tw" aria-label="Chinchaysuyo"></p>
+        <p class="cap sub">Cinco añitos “B” · Promoción 2026</p>
+        <button class="btn" id="open">Abrir invitación</button>
+      </div>
+    </div>
+    <button id="mus" aria-label="Activar o silenciar música">🔊</button>
+
+    <header id="hero">
+      <div class="ph">
+        <div
+          class="bg"
+          style="
+            background-image:
+              url(&quot;img/head.jpg&quot;),
+              linear-gradient(170deg, #e3232a, #8f1019 52%, #161c4a);
+          "
+        ></div>
+        <div class="rays" aria-hidden="true"></div>
+        <div class="hl">
+          <img src="img/insigniaa.png" alt="" onerror="this.remove()" />
+        </div>
+        <div class="hc">
+          <p class="cap" style="--i: 0">Celebramos nuestra promoción</p>
+          <h1 class="scr" style="--i: 1">Cinco Añitos “B”</h1>
+          <p class="cap d" style="--i: 2">18 · Diciembre · 2026</p>
+          <p class="cap d" style="--i: 3; margin-top: 8px; opacity: 0.9">
+            Institución Educativa Chinchaysuyo
+          </p>
+        </div>
+      </div>
+      <div class="pn">
+        <p>Promoción 2026 · Cinco añitos “B”</p>
+        <span class="hrt">♥</span>
+      </div>
+    </header>
+
+    <section class="band white">
+      <div class="in">
+        <h2 class="scr rv">Nos complace invitarte</h2>
+        <div class="ln rv"></div>
+        <p class="txt rv">
+          La Institución Educativa Chinchaysuyo tiene el agrado de invitar a
+          nuestros familiares y seres queridos a compartir una noche muy
+          especial en la ceremonia de graduación de nuestros pequeños.
+        </p>
+        <p class="txt rv">
+          Será una noche llena de alegría, emoción y recuerdos inolvidables,
+          celebrando una hermosa etapa que llega a su fin para dar inicio a
+          nuevas aventuras.
+        </p>
+        <p class="txt rv" style="color: var(--blue)">
+          ¡Los esperamos para compartir juntos este momento tan especial!
+        </p>
+        <div class="stf rv">
+          <p class="cap">Padrino</p>
+          <p class="pr">Enrique Arturo Hernández Salhuana</p>
+          <p class="cap">Madrina</p>
+          <p class="pr">Margarita Martínez Yataco</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band blue">
+      <div class="in">
+        <h2 class="scr rv">Falta muy poco</h2>
+        <div class="ln rv"></div>
+        <div class="cd rv">
+          <div><b id="d">0</b><span>Días</span></div>
+          <div><b id="h">0</b><span>Horas</span></div>
+          <div><b id="m">0</b><span>Min</span></div>
+          <div><b id="s">0</b><span>Seg</span></div>
+        </div>
+        <div class="row rv" style="margin-top: 34px">
+          <a
+            class="btn"
+            target="_blank"
+            rel="noopener"
+            href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Promoci%C3%B3n+Cinco+A%C3%B1itos+B+-+I.E.+Chinchaysuyo&dates=20261218T220000Z/20261219T030000Z&location=Sal%C3%B3n+de+Recepci%C3%B3n+Maritere,+Carretera+Zu%C3%B1ampe,+Chincha"
+            >Guardar en calendario</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="band mist">
+      <div class="in">
+        <h2 class="scr rv">Nuestros pequeños graduados</h2>
+        <div class="ln rv"></div>
+        <p class="hint rv">Toca la foto para verla en grande</p>
+        <div class="gal rv">
+          <div
+            class="gstage"
+            id="gstage"
+            tabindex="0"
+            aria-label="Fotos de la promoción"
+          ></div>
+          <button class="gb gp" id="pv" aria-label="Foto anterior">‹</button>
+          <button class="gb gn" id="nx" aria-label="Foto siguiente">›</button>
+        </div>
+        <div class="thumbs rv" id="thumbs"></div>
+        <div class="pb"><i id="pbi"></i></div>
+        <p class="cnt" id="cnt"></p>
+      </div>
+    </section>
+    <div id="lb" role="dialog" aria-label="Foto ampliada">
+      <img id="lbi" alt="" /><button aria-label="Cerrar">×</button>
+    </div>
+
+    <section class="band blue">
+      <div class="in">
+        <h2 class="scr rv">Programa</h2>
+        <div class="ln rv"></div>
+        <div class="tl">
+          <div class="rv">
+            <b>5:00 pm</b>
+            <article>
+              <h3>Recepción</h3>
+              <span>Bienvenida y acomodo de familias e invitados</span>
+            </article>
+          </div>
+          <div class="rv">
+            <b>5:30 pm</b>
+            <article>
+              <h3>Ingreso de los graduados</h3>
+              <span>Nuestros pequeños entran con música y alegría</span>
+            </article>
+          </div>
+          <div class="rv">
+            <b>6:00 pm</b>
+            <article>
+              <h3>Palabras de los padrinos</h3>
+              <span>Un momento de gratitud y despedida</span>
+            </article>
+          </div>
+          <div class="rv">
+            <b>6:30 pm</b>
+            <article>
+              <h3>Entrega de diplomas</h3>
+              <span>Recuerdos y regalos de los padrinos</span>
+            </article>
+          </div>
+          <div class="rv">
+            <b>7:15 pm</b>
+            <article>
+              <h3>Baile con sus padres</h3>
+              <span>Un vals y un abrazo muy especial</span>
+            </article>
+          </div>
+          <div class="rv">
+            <b>8:00 pm</b>
+            <article>
+              <h3>Brindis y compartir</h3>
+              <span>Celebramos juntos esta etapa</span>
+            </article>
+          </div>
+        </div>
+        <p class="rv" style="opacity: 0.8; margin-top: 14px; font-size: 0.9rem">
+          Horarios referenciales
+        </p>
+      </div>
+    </section>
+
+    <section class="band white">
+      <div class="in">
+        <h2 class="scr rv">¿Dónde será?</h2>
+        <div class="ln rv"></div>
+        <div class="card rv">
+          <p class="scr">Salón de Recepción Maritere</p>
+          <p class="cap" style="margin: 8px 0">
+            Carretera Sunampe · al costado de la discoteca Picasso
+          </p>
+          <p style="margin-bottom: 6px">Viernes 18 de diciembre · 5:00 p. m.</p>
+          <p style="margin-bottom: 18px; font-size: 0.9rem; opacity: 0.75">
+            Se ruega puntualidad
+          </p>
+          <a
+            class="btn rb"
+            target="_blank"
+            rel="noopener"
+            href="https://www.google.com/maps/search/?api=1&query=Salon+de+Recepcion+Maritere+Carretera+Zunampe+Chincha+Peru"
+            >Cómo llegar</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="band mist">
+      <div class="in">
+        <h2 class="scr rv">Detalles</h2>
+        <div class="ln rv"></div>
+        <div class="g3">
+          <div class="rv">
+            <i aria-hidden="true">👗</i>
+            <h3>Invitados</h3>
+            <p>Vestimenta elegante.</p>
+          </div>
+          <div class="rv">
+            <i class="sw" aria-hidden="true"></i>
+            <h3>Promocionados</h3>
+            <p>Niños y niñas de color lila bebé.</p>
+          </div>
+          <div class="rv">
+            <i aria-hidden="true">⏰</i>
+            <h3>Puntualidad</h3>
+            <p>La ceremonia inicia a las 5:00 p. m.</p>
+          </div>
+          <div class="rv">
+            <i aria-hidden="true">📸</i>
+            <h3>Fotos</h3>
+            <p>Habrá un espacio para el recuerdo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band blue" id="rsvp">
+      <div class="in">
+        <h2 class="scr rv">Confirma tu asistencia</h2>
+        <div class="ln rv"></div>
+        <form class="rv" onsubmit="return false;">
+          <label
+            >Tu nombre<input
+              id="nm"
+              placeholder="Nombre y apellido"
+              autocomplete="name"
+          /></label>
+          <label
+            >Personas que asistirán<select id="ng">
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+              <option>4</option>
+              <option>5</option>
+            </select></label
+          >
+          <div class="row">
+            <button class="btn" id="yes" type="button">Sí, asistiré</button>
+            <button class="btn ol" id="no" type="button">No podré ir</button>
+          </div>
+          <div class="row" style="margin-top: 0">
+            <button class="btn ol" id="sh" type="button">
+              Compartir invitación
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer
+      class="band blue"
+      style="padding-bottom: 100px; background: #161c4a"
+    >
+      <div class="in rv">
+        <p class="scr">Gracias por ser parte de nuestra historia</p>
+        <p class="cap" style="margin-top: 14px">Cinco añitos “B” · 2026</p>
+        <p style="opacity: 0.75">Institución Educativa Chinchaysuyo</p>
+      </div>
+    </footer>
+    <script src="index.js"></script>
+  </body>
+</html>
